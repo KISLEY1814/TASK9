@@ -8,5 +8,16 @@ public class University extends Organisation {
         this.faculties = faculties;
     }
 
-
+    @Override
+    public void displayDetails() {
+        System.out.println("🎓 University Details:");
+        System.out.println("Name: " + name);
+        System.out.println("Location: " + location);
+        System.out.println("Category: " + category);
+        System.out.println("Students Enrolled: " + numberOfStudents);
+        System.out.println("Faculties: " + faculties);
+        System.out.println("Education Budget Estimate: $" + computeValue(100000));
+        System.out.println("----------------------------------");
+    }
 }
+

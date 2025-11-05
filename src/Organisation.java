@@ -8,4 +8,8 @@ public abstract class Organisation {
         this.location = location;
         this.category = category;
     }
+ public abstract void displayDetails();
+public double computeValue(double baseCost) {
+    return baseCost * 1.15;
+}
 }
